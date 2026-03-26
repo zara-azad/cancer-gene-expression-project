@@ -9,6 +9,10 @@ The dataset contains:
 - Gene Two expression
 - Cancer label (0 = no cancer, 1 = cancer)
 
+The dataset used in this project is publicly available on Kaggle:
+
+https://www.kaggle.com/datasets/brsahan/genomic-data-for-cancer
+
 ## Method
 - Visualised gene expression data
 - Observed separation between cancer and non-cancer samples
